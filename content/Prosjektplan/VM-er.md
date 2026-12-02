@@ -28,3 +28,4 @@ Bruker `gb-rolleNN`. `gb` som står for GrønnBank. Rollen beskriver funksjonen,
 
 ## Nettverksskisse
 
+![[nettverkskisse.png]]
