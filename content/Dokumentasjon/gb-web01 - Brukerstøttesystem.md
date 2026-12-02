@@ -1,8 +1,8 @@
 # Brukerstøttesystem på gb-web01
 
-**GrønnBank AS · Oppgave 3 · Oppdatert 2. desember 2026**
+**GrønnBank Oppgave 3 desember 2026**
 
-Nginx viser React på `http://192.168.10.2`. API-kall går til Express på `127.0.0.1:3000`. Sakene lagres i SQLite på serveren.
+Nginx viser React på `http://192.168.10.2`. API kall går til Express på `127.0.0.1:3000`. Sakene lagres i SQLite på serveren.
 
 ## Hent koden og publiser React
 
@@ -43,7 +43,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ## Express-tjenesten
 
-Filen ligger i `/etc/systemd/system/gronnbank-support.service`. Express kjører som tjenestebrukeren `gronnbank-support` og starter når serveren starter. `DATABASE_PATH` angir databasefilen, og `SUPPORT_CLIENT_SUBNET` angir hvilket nett som har supporttilgang.
+Filen ligger i `/etc/systemd/system/gronnbank-support.service`. Express kjører som tjenestebrukeren `gronnbank-support` og starter når serveren starter. `DATABASE_PATH` gir databasefilen, og `SUPPORT_CLIENT_SUBNET` gir hvilket nett som har supporttilgang.
 
 ```ini
 [Unit]
@@ -61,11 +61,11 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-Kjør `sudo systemctl daemon-reload` etter endring i tjenestefilen. Bruk `sudo systemctl enable --now gronnbank-support` ved første oppstart og `sudo systemctl restart gronnbank-support` etter en backend oppdatering.
+Kjørt `sudo systemctl daemon-reload` etter endring i tjenestefilen. Bruk `sudo systemctl enable --now gronnbank-support` ved første oppstart og `sudo systemctl restart gronnbank-support` etter en backend oppdatering.
 
 ## Express-koden
 
-Koden ligger i `backend/server.cjs` i Git-repoet. Dette viser hvilken databasefil Express åpner, og ruten som brukes for å sjekke at API-et svarer.
+Koden ligger i `backend/server.cjs` i Git repoet. Dette viser hvilken databasefil Express åpner, og ruten som brukes for å sjekke at API-et svarer.
 
 ```javascript
 const databasefil = process.env.DATABASE_PATH || join(__dirname, 'data', 'saker.sqlite');
@@ -88,4 +88,4 @@ curl -i http://127.0.0.1:3000/api/helse
 curl -i http://192.168.10.2/api/helse
 ```
 
-Tjenesten skal vise `active`, og begge API testene skal gi **HTTP 200** og `{"status":"ok"}`. API-et svarer både direkte og via Nginx, og Express starter automatisk.
+Tjenesten skal vise `active`, og begge API testene skal gi **HTTP 200** og `{"status":"ok"}`. API et svarer både direkte og via Nginx, og Express starter automatisk.

@@ -34,6 +34,11 @@ Trykk **Win + R**, skriv `ncpa.cpl` og trykk **Enter**. Åpne **Egenskaper** for
 | Foretrukket DNS | `192.168.20.1` |
 | Alternativ DNS | Tomt |![[statisk-ip-til-klient01.png]]
 ![[statisk-ip-til-klient01 1.png]]
+
+Admin har derimot en annen statisk ip-adresse:
+
+![[statisk-ip-til-admin01.png]]
+
 ## Kontroll etter oppsett
 
 | Kontroll        | Forventet resultat                                                                                   |
@@ -42,3 +47,8 @@ Trykk **Win + R**, skriv `ncpa.cpl` og trykk **Enter**. Åpne **Egenskaper** for
 
 
 ![[ipconfig-på-klient01.png]]
+
+
+til Admin:
+
+![[ipconfig-på-admin01.png]]
