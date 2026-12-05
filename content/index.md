@@ -16,3 +16,13 @@ Dokumentasjon for forberedelsesdelen av IT-eksamen.
 - [[gb-web01 - Ubuntu Server|Ubuntu-server]]
 - [[gb-web01 - Brukerstøttesystem|Brukerstøttesystem]]
 - [[Saksflyt|Saksflyt]]
+
+## Testbrukere
+
+Dette er oppdiktede eksempler til skoleoppgaven. Kontoene er ikke satt opp i systemet.
+
+| Brukernavn | Eksempelpassord |
+| --- | --- |
+| bruker1 | passord123 |
+| bruker2 | demo456 |
+| bruker3 | test789 |
