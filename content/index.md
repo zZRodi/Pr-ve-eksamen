@@ -26,3 +26,5 @@ Dette er oppdiktede eksempler til skoleoppgaven. Kontoene er ikke satt opp i sys
 | bruker1 | passord123 |
 | bruker2 | demo456 |
 | bruker3 | test789 |
+
+- [[Brukernavn og passord]]
