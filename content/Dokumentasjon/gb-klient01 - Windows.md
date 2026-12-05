@@ -3,7 +3,7 @@
 **Dato** 30. november 2026  
 **Prosjekt** GrønnBank AS, Ski
 
-`gb-klient01` er en Windows-VM som skal være en vanlig bruker. Den skal brukes til å teste brukerstøttesystemet fra klientnettet. Klientnettet `192.168.20.0/26` og servernettet `192.168.10.0/28` er koblet sammen via pfSense. Se [[VM]] og [[IP-adresser]].
+`gb-klient01` er en Windows-VM som skal være en vanlig bruker. Den skal brukes til å teste brukerstøttesystemet fra klientnettet. Klientnettet `192.168.20.0/26` og servernettet `192.168.10.0/28` er koblet sammen via pfSense. Se [[VM-er]] og [[IP-adresser]].
 
 ## VM-oppsett
 
@@ -32,7 +32,9 @@ Trykk **Win + R**, skriv `ncpa.cpl` og trykk **Enter**. Åpne **Egenskaper** for
 | Subnettmaske | `255.255.255.192` (prefikslengde `26`) |
 | Standard gateway | `192.168.20.1` |
 | Foretrukket DNS | `192.168.20.1` |
-| Alternativ DNS | Tomt |![[statisk-ip-til-klient01.png]]
+| Alternativ DNS | Tomt |
+
+![[statisk-ip-til-klient01.png]]
 ![[statisk-ip-til-klient01 1.png]]
 
 Admin har derimot en annen statisk ip-adresse:

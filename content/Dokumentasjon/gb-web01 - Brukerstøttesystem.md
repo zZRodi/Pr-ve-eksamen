@@ -15,7 +15,7 @@ git log -1 --oneline
 npm ci --include=dev && npm run build && sudo cp -r dist/. /var/www/gronnbank-support/
 ```
 
-Ved første installasjon klones repoet til `~/gronnbank-support-kode`, og webmappen opprettes med `sudo mkdir -p /var/www/gronnbank-support`. Se [[Oppgave 3 - Oppsett fra start]] for førstegangsoppsettet.
+Ved første installasjon klones repoet til `~/gronnbank-support-kode`, og webmappen opprettes med `sudo mkdir -p /var/www/gronnbank-support`.
 
 ## Nginx-konfigurasjonen
 

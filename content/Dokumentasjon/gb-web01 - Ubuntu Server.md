@@ -3,7 +3,7 @@
 **Dato** 30. november 2026  
 **Prosjekt** GrønnBank AS, Ski
 
-`gb-web01` er den virtuelle serveren som skal drifte brukerstøttesystemet. Se [[gb-web01|utrullingsplanen]] for de planlagte applikasjonstjenestene og [[IP-adresser]] for nettverksoversikten.
+`gb-web01` er den virtuelle serveren som skal drifte brukerstøttesystemet. Se [[gb-web01 - Brukerstøttesystem|installasjonen av brukerstøttesystemet]] for de planlagte applikasjonstjenestene og [[IP-adresser]] for nettverksoversikten.
 
 ## VM og nettverk
 
@@ -27,7 +27,7 @@
 3. Beholdt standard pakkespeil `http://archive.ubuntu.com/ubuntu/`.
 4. Disk innstillingene er urørt.
 5. Sett Your serverss name til `gb-web01` og opprett den lokale administratorkontoen.
-![[66eb2b07-64b2-4fec-84e9-42c91d0ce8c9.png]]
+
 ## Pakkespeil
 
 

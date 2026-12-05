@@ -1,9 +1,18 @@
-# GrønnBank AS
+---
+title: GrønnBank AS
+---
 
-Her finner du dokumentasjonen for eksamensprosjektet mitt.
+Dokumentasjon for forberedelsesdelen av IT-eksamen.
 
-- [[Arbeidsplan - GrønnBank|Arbeidsplan]]
+## Plan og nettverk
+
+- [[VM-er|Virtuelle maskiner og nettverksskisse]]
 - [[IP-adresser|IP-plan]]
 - [[gb-fw01 - pfSense|Brannmuroppsett]]
+
+## Installasjon og brukerstøtte
+
+- [[gb-klient01 - Windows|Windows-klienter]]
+- [[gb-web01 - Ubuntu Server|Ubuntu-server]]
 - [[gb-web01 - Brukerstøttesystem|Brukerstøttesystem]]
-- [[Oppgave 4 - Saksflyt|Saksflyt]]
+- [[Saksflyt|Saksflyt]]
