@@ -16,3 +16,4 @@ Dokumentasjon for forberedelsesdelen av IT-eksamen.
 - [[gb-web01 - Ubuntu Server|Ubuntu-server]]
 - [[gb-web01 - Brukerstøttesystem|Brukerstøttesystem]]
 - [[Saksflyt|Saksflyt]]
+- [[Tilgangsoversikt|Tilgangsoversikt]]
