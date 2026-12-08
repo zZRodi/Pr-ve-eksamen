@@ -32,3 +32,21 @@
 
 
 Pakkespeilen og DNS feilen ble fikset ved å, sjekk at Services - DNS Resolver i pfSense er aktiv. Deretter Firewall - Rules - OPT1 tillate DNS fra `192.168.10.2` til `192.168.10.1` på TCP og UDP port 53. Til slutt ga jeg tillatelse til serverens trafikk til pakkespeilet på HTTP eller HTTPS.
+
+1. **Systemd-filen** – viser hvordan serveren starter `server.cjs`.
+   ```bash
+   sudo nano -v "$(systemctl show -p FragmentPath --value gronnbank-support.service)"
+   ```
+2. **Nginx-filen** – viser hvor React-filene ligger og hvordan `/api/` videresendes til Express.
+   ```bash
+   sudo nano -v /etc/nginx/sites-available/gronnbank-support
+   ```
+3. **Backend-koden** – viser Express-rutene og SQL-spørringene.
+   ```bash
+   nano -v ~/gronnbank-support-kode/backend/server.cjs
+   ```
+4. **Databasemappen og tabelldefinisjonen** – `/var/lib/gronnbank-support/` er mappen, og `saker.sqlite` er databasefilen. Bruk `ls` for å vise filen og `sqlite3` for å vise SQL-definisjonen til tabellen `saker`.
+   ```bash
+   sudo ls -lh /var/lib/gronnbank-support/
+   sudo sqlite3 -readonly /var/lib/gronnbank-support/saker.sqlite '.schema saker'
+   ```
